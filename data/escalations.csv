@@ -1,0 +1,6 @@
+ticket_id,time,question,reason,status
+ESC-20261221191638,2026-12-21T19:16:38.311087,What is NLU,low confidence or no confirmed source,OPEN
+ESC-20261221191709,2026-12-21T19:17:09.580103,give summary of CO1,low confidence or no confirmed source,OPEN
+ESC-20261221191748,2026-12-21T19:17:48.522312,who won yesterday cricket match,low confidence or no confirmed source,OPEN
+ESC-20261221192539,2026-12-21T19:25:39.674808,who won yesterday cricket match,low confidence or no confirmed source,OPEN
+ESC-20261231204458,2026-12-31T20:44:58.735313,who won yesterday cricket match,low confidence or no confirmed source,OPEN

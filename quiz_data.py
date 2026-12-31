@@ -1,0 +1,50 @@
+QUIZ_DATA = {
+"1": [
+("What is chatbot?", ["Software that converses with user", "Hardware robot only", "Database", "Printer"], "Software that converses with user"),
+("Conversational AI means?", ["AI that understands and responds in conversation", "Only image processing", "Only data storage", "Only gaming"], "AI that understands and responds in conversation"),
+("Main component of chatbot?", ["Intent recognition", "Printer driver", "Monitor", "Keyboard"], "Intent recognition"),
+("Rule-based chatbot works by?", ["Fixed rules", "Self learning only", "Image recognition", "Voice only"], "Fixed rules"),
+("AI-based chatbot advantage?", ["Understands varied sentences", "No data needed", "Never wrong", "No testing needed"], "Understands varied sentences"),
+("Virtual assistant example?", ["Alexa", "MS Word", "Calculator", "Paint"], "Alexa"),
+("Chatbot architecture layer?", ["NLP layer", "Power layer", "Display layer only", "Cable layer"], "NLP layer"),
+("Intent means?", ["Purpose of user question", "Font size", "File name", "Password"], "Purpose of user question"),
+("Entity means?", ["Important value in question", "Button color", "Page number", "User photo"], "Important value in question"),
+("Limitation of chatbot?", ["May misunderstand context", "Always perfect", "No maintenance", "Answers everything"], "May misunderstand context"),
+],
+}
+QUIZ_DATA["2"] = [
+("NLP full form?", ["Natural Language Processing", "New Language Program", "Network Language Protocol", "Natural Logic Process"], "Natural Language Processing"),
+("Tokenization means?", ["Splitting text into tokens", "Deleting text", "Translating text", "Printing text"], "Splitting text into tokens"),
+("Stop word example?", ["the", "chatbot", "tokenization", "intent"], "the"),
+("Text normalization includes?", ["Lowercase conversion", "Increasing font", "Adding image", "Changing password"], "Lowercase conversion"),
+("Stemming example?", ["running to run", "run to running", "good to better", "child to children"], "running to run"),
+("Lemmatization uses?", ["Dictionary base form", "Random cut", "Image", "Audio"], "Dictionary base form"),
+("POS tagging identifies?", ["Noun verb adjective", "File size", "IP address", "Color"], "Noun verb adjective"),
+("NER identifies?", ["Person place date entities", "Font style", "Page layout", "Battery level"], "Person place date entities"),
+("Intent recognition finds?", ["Purpose of question", "User age", "Screen size", "File type"], "Purpose of question"),
+("NLP library example?", ["NLTK", "Photoshop", "Excel", "PowerPoint"], "NLTK"),
+]
+QUIZ_DATA["3"] = [
+("Machine Learning means?", ["Learning patterns from data", "Manual rules only", "Hardware repair", "Data deletion"], "Learning patterns from data"),
+("Supervised learning needs?", ["Labeled data", "No data", "Only image", "Only voice"], "Labeled data"),
+("Unsupervised learning finds?", ["Hidden groups", "Correct label always", "Password", "Font"], "Hidden groups"),
+("Training data used for?", ["Teaching model", "Final checking only", "Printing", "Deleting"], "Teaching model"),
+("Testing data used for?", ["Checking unseen performance", "Training model", "Data collection", "Labeling"], "Checking unseen performance"),
+("TF-IDF used for?", ["Text feature importance", "Image resize", "Audio record", "File compress"], "Text feature importance"),
+("Classification predicts?", ["Category label", "Continuous price only", "Image color", "File size"], "Category label"),
+("Naive Bayes based on?", ["Probability", "Decision rules only", "Clustering", "Reward"], "Probability"),
+("Intent classification output?", ["Intent label", "Photo", "PDF", "Video"], "Intent label"),
+("F1 score balance of?", ["Precision and Recall", "Accuracy and Speed", "Train and Test", "Input and Output"], "Precision and Recall"),
+]
+QUIZ_DATA["4"] = [
+("First step in chatbot design?", ["Define purpose and users", "Deploy directly", "Buy server", "Print report"], "Define purpose and users"),
+("Rule-based chatbot uses?", ["Fixed if-else rules", "Deep learning only", "Image data", "Voice only"], "Fixed if-else rules"),
+("NLP chatbot architecture includes?", ["Intent layer", "Power cable layer", "Printer layer", "Monitor layer"], "Intent layer"),
+("Intent-based design maps?", ["Purpose to action", "Color to font", "File to folder", "User to photo"], "Purpose to action"),
+("FAQ chatbot answers from?", ["Prepared Q and A database", "Random guess", "Image search", "Audio file"], "Prepared Q and A database"),
+("Chatbot framework example?", ["Dialogflow", "MS Paint", "Calculator", "Notepad"], "Dialogflow"),
+("API integration helps chatbot to?", ["Connect other systems", "Change font", "Increase brightness", "Delete data"], "Connect other systems"),
+("Chatbot testing checks?", ["Answer correctness", "Screen size", "Battery", "Keyboard"], "Answer correctness"),
+("Deployment means?", ["Making chatbot online", "Deleting chatbot", "Designing logo", "Writing notes"], "Making chatbot online"),
+("Future trend of chatbot?", ["Agentic AI", "No internet", "Only text file", "Manual answer"], "Agentic AI"),
+]

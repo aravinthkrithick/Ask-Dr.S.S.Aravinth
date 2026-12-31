@@ -1,0 +1,41 @@
+topic_no,co,topic,importance,minutes
+1,1,Introduction to Artificial Intelligence,4,30
+2,1,Fundamentals of Conversational AI,4,30
+3,1,Introduction to Chatbots and Virtual Assistants,4,30
+4,1,Evolution and History of Chatbots,4,30
+5,1,Types of Chatbots Rule-Based and AI-Based,5,30
+6,1,Working Principles of Chatbots,4,30
+7,1,Architecture of Conversational AI Systems,4,30
+8,1,Components of a Chatbot System,4,30
+9,1,Applications of Chatbots in Various Domains,4,30
+10,1,Advantages Limitations and Challenges of Chatbots,5,30
+11,2,Introduction to Natural Language Processing,4,30
+12,2,Fundamentals of Human Language Processing,4,30
+13,2,Text Processing and Text Normalization,4,30
+14,2,Tokenization and Sentence Segmentation,4,30
+15,2,Stop Words Removal and Text Cleaning,5,30
+16,2,Stemming Lemmatization and POS,4,30
+17,2,NLG and Concepts,4,30
+18,2,Named Entity Recognition,4,30
+19,2,Intent Recognition and Entity Extraction,4,30
+20,2,Introduction to NLP Libraries and Tools,5,30
+21,3,Introduction to Machine Learning,4,30
+22,3,Types of Machine Learning,4,30
+23,3,Supervised and Unsupervised Learning,4,30
+24,3,Fundamentals of Training and Testing Datasets,4,30
+25,3,Data Collection and Data Preparation,5,30
+26,3,Feature Extraction and Text Representation,4,30
+27,3,Introduction to Classification Algorithms,4,30
+28,3,Decision Tree and Naive Bayes Classifiers,4,30
+29,3,Intent Classification Using Machine Learning,4,30
+30,3,Model Evaluation Accuracy Precision Recall F1,5,30
+31,4,Fundamentals of Chatbot Design and Development,4,30
+32,4,Rule-Based Chatbot Design and Working Principles,4,30
+33,4,NLP-Based Chatbot Architecture,4,30
+34,4,Intent-Based Chatbot Design,4,30
+35,4,FAQ-Based Chatbot Systems,5,30
+36,4,Chatbot Application Development Frameworks,4,30
+37,4,Chatbot Integration with Web Applications,4,30
+38,4,Chatbot Testing Validation and Debugging,4,30
+39,4,Chatbot Deployment Methods and Hosting Platforms,4,30
+40,4,Applications Maintenance and Future Trends of Chatbots,5,30
