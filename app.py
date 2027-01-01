@@ -23,6 +23,14 @@ try:
     from quiz_data import QUIZ_DATA
 except:
     QUIZ_DATA={}
+try:
+    from self_assessment import SELF_QUESTIONS
+except:
+    SELF_QUESTIONS={}
+try:
+    from skilling_data import EXPERIMENTS
+except:
+    EXPERIMENTS=[]
 st.set_page_config(page_title="Ask Dr. S. S. Aravinth", layout="wide")
 st.markdown("""
 <style>
@@ -118,7 +126,7 @@ section[data-testid="stSidebar"] {display:none;}
 .block-container {padding-right:310px !important;}
 </style>""", unsafe_allow_html=True)
 with st.container(key="navpanel"):
-    page=st.selectbox("Select Page",["Ask Doubt","Learn CO1 to CO4","Quiz","Testing Panel","Faculty Tickets"])
+    page=st.selectbox("Select Page",["Ask Doubt","Learn CO1 to CO4","Quiz","Self Assessment","Skilling Exercise","Faculty Tickets"])
 left, right = st.columns([1,3])
 with left:
     if os.path.exists('kl_logo.png'): st.image('kl_logo.png', width=220)
@@ -141,12 +149,11 @@ st.divider()
 if page=="Ask Doubt":
     st.subheader('Ask Your Doubt')
     st.write('Click suggested question or type your own doubt below.')
-    b1,b2,b3,b4 = st.columns(4)
     clicked = None
-    if b1.button('What is chatbot?'): clicked = 'what is chatbot'
-    if b2.button('What is tokenization?'): clicked = 'what is tokenization'
-    if b3.button('Give me quiz'): clicked = 'give me quiz'
-    if b4.button('3 day study plan'): clicked = '3 day study plan'
+    suggested = ["What is chatbot?","What is Conversational AI?","What is tokenization?","Give example for NER","What is intent classification?","What is TF-IDF?","What is chatbot deployment?","Give example for rule-based chatbot"]
+    cols = st.columns(4)
+    for i, q in enumerate(suggested):
+        if cols[i % 4].button(q): clicked = q.lower()
     q=st.chat_input("Ask doubt from CO1 to CO4") or clicked
     if q:
         st.chat_message("user").write(q); ans,trace=orchestrator(q); st.chat_message("assistant").write(ans)
@@ -208,6 +215,26 @@ elif page=="Quiz":
         if score>=8: st.success("Excellent")
         elif score>=5: st.info("Good. Revise wrong questions.")
         else: st.warning("Revise CO topics and try again.")
+elif page=="Self Assessment":
+    st.subheader("Self Assessment: 10 Questions per CO")
+    co=st.selectbox("Select CO for Self Assessment",["1","2","3","4"])
+    for i,q in enumerate(SELF_QUESTIONS.get(co, [])):
+        st.write(f"Q{i+1}. {q}")
+        st.text_area("Write your answer", key=f"self_{co}_{i}", height=70)
+    if st.button("Submit Self Assessment"):
+        st.success("Self assessment submitted. Compare your answers with Learn page topics.")
+elif page=="Skilling Exercise":
+    st.subheader("Skilling Exercise")
+    titles=[f"Experiment {i+1}: {e['title']}" for i,e in enumerate(EXPERIMENTS)]
+    selected=st.selectbox("Select Experiment", titles)
+    exp=EXPERIMENTS[titles.index(selected)]
+    st.markdown(f"### {selected}")
+    st.markdown("#### Explanation")
+    st.info(exp["explanation"])
+    st.markdown("#### Program")
+    st.code(exp["program"], language="python")
+    st.markdown("#### Output")
+    st.code(exp["output"], language="text")
 elif page=="Testing Panel":
     cases=[("what is chatbot","Chatbot"),("what is tokenization","Tokenization"),("what topics in unit 3","CO3"),("give me quiz","Q1"),("who won yesterday cricket match","Escalated")]
     if st.button("Run Test Cases"):
