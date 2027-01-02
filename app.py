@@ -31,6 +31,10 @@ try:
     from skilling_data import EXPERIMENTS
 except:
     EXPERIMENTS=[]
+try:
+    from diagrams import SCHEMATICS, draw_schematic
+except Exception as e:
+    SCHEMATICS={}; print(e)
 st.set_page_config(page_title="Ask Dr. S. S. Aravinth", layout="wide")
 st.markdown("""
 <style>
@@ -126,7 +130,12 @@ section[data-testid="stSidebar"] {display:none;}
 .block-container {padding-right:310px !important;}
 </style>""", unsafe_allow_html=True)
 with st.container(key="navpanel"):
-    page=st.selectbox("Select Page",["Ask Doubt","Learn CO1 to CO4","Quiz","Self Assessment","Skilling Exercise","Faculty Tickets"])
+    page=st.selectbox("Select Page",["Ask Doubt","Learn CO1 to CO4","Quiz","Self Assessment","Skilling Exercise"])
+st.markdown('''
+<style>
+div[data-testid="stMetricValue"], div[data-testid="stMetricLabel"], div[data-testid="stMetricLabel"] p {color:#0b2a5b !important;}
+</style>
+''', unsafe_allow_html=True)
 left, right = st.columns([1,3])
 with left:
     if os.path.exists('kl_logo.png'): st.image('kl_logo.png', width=220)
@@ -139,7 +148,8 @@ st.markdown('''<div style="font-family:Georgia; font-size:16px; font-style:itali
 This is an Agentic Academic Mentor Chatbot that helps students learn the full Conversational AI subject through detailed topic learning, doubt answering, examples, quiz and faculty escalation. It covers CO1 to CO4 with 40 topics, viva questions, classroom activities and summary for easy revision.
 </div>''', unsafe_allow_html=True)
 m1,m2,m3,m4 = st.columns(4)
-m1.metric('Course Outcomes','4'); m2.metric('Total Topics','40'); m3.metric('Agents','6'); m4.metric('Quiz Questions','40')
+for col, label, value in [(m1,'Course Outcomes','4'),(m2,'Total Topics','40'),(m3,'Agents','6'),(m4,'Quiz Questions','40')]:
+    col.markdown(f'<div style="background:white;border-radius:16px;padding:16px;box-shadow:0 4px 18px rgba(0,0,0,0.12);text-align:center;"><div style="color:#555555;font-size:14px;">{label}</div><div style="color:#0b2a5b;font-size:32px;font-weight:bold;">{value}</div></div>', unsafe_allow_html=True)
 c1,c2,c3,c4 = st.columns(4)
 c1.success('CO1\n\nFoundations of Conversational AI\n\nTopics 1-10')
 c2.info('CO2\n\nNLP and Dialogue\n\nTopics 11-20')
@@ -169,6 +179,9 @@ elif page=="Learn CO1 to CO4":
         st.markdown("**Key Points:**")
         for k in d["key_points"]: st.write("- "+k)
         st.markdown("**Flow:**"); st.code(d["flow"])
+        if tn in SCHEMATICS:
+            st.markdown("#### Schematic Diagram")
+            st.pyplot(draw_schematic(tn))
         if tn==7 and os.path.exists("architecture.png"): st.image("architecture.png", caption="Architecture of Conversational AI System", width=700)
         st.success("Example: "+d["example"])
         all_ex = {**EXTRA_EXAMPLES, **EXTRA_EXAMPLES3}
