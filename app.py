@@ -136,6 +136,12 @@ st.markdown('''
 div[data-testid="stMetricValue"], div[data-testid="stMetricLabel"], div[data-testid="stMetricLabel"] p {color:#0b2a5b !important;}
 </style>
 ''', unsafe_allow_html=True)
+st.markdown('''
+<style>
+h1, h2, h3, h4, h5, h6, .stMarkdown h1, .stMarkdown h2, .stMarkdown h3, .stMarkdown h4 {color:#0b2a5b !important;}
+.stMarkdown p, .stMarkdown li, label, .stSelectbox label {color:#0b2a5b !important;}
+</style>
+''', unsafe_allow_html=True)
 left, right = st.columns([1,3])
 with left:
     if os.path.exists('kl_logo.png'): st.image('kl_logo.png', width=220)
